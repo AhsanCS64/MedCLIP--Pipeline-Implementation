@@ -1,0 +1,15 @@
+{
+  "source": "Authors' repository example_data/view1_frontal.jpg",
+  "descriptions": [
+    {
+      "text": "lungs remain severely hyperinflated with upper lobe emphysema",
+      "pretrained_cosine": -0.0338338278234005,
+      "adapted_cosine": -0.011931990273296833
+    },
+    {
+      "text": "opacity left costophrenic angle is new since prior exam",
+      "pretrained_cosine": -0.06663182377815247,
+      "adapted_cosine": -0.05346240475773811
+    }
+  ]
+}

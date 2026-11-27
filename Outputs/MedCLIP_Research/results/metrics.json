@@ -1,0 +1,82 @@
+{
+  "pretrained": {
+    "macro_roc_auc": 0.3535238097020571,
+    "macro_average_precision": 0.04702336357076593,
+    "macro_f1_calibrated": 0.10389325429235434,
+    "macro_precision_calibrated": 0.0580142593801065,
+    "macro_recall_calibrated": 0.5405610826706162,
+    "exact_match_accuracy_calibrated": 0.0248,
+    "per_class": {
+      "Atelectasis": {
+        "roc_auc": 0.40850107955489123,
+        "average_precision": 0.0868000954063433,
+        "threshold": -0.12263669818639755,
+        "positives": 270
+      },
+      "Cardiomegaly": {
+        "roc_auc": 0.3411209014657291,
+        "average_precision": 0.016161860871035483,
+        "threshold": -0.09345363080501556,
+        "positives": 58
+      },
+      "Consolidation": {
+        "roc_auc": 0.4783258848918418,
+        "average_precision": 0.041459375851908814,
+        "threshold": -0.03872980177402496,
+        "positives": 98
+      },
+      "Edema": {
+        "roc_auc": 0.3313281674823273,
+        "average_precision": 0.015422862957367306,
+        "threshold": -0.027030151337385178,
+        "positives": 48
+      },
+      "Pleural Effusion": {
+        "roc_auc": 0.20834301511549624,
+        "average_precision": 0.07527262276717475,
+        "threshold": -0.1092621237039566,
+        "positives": 306
+      }
+    }
+  },
+  "projection_finetuned": {
+    "macro_roc_auc": 0.8081442855009747,
+    "macro_average_precision": 0.253203760305632,
+    "macro_f1_calibrated": 0.30251598111945954,
+    "macro_precision_calibrated": 0.2325583787711981,
+    "macro_recall_calibrated": 0.45720562937818804,
+    "exact_match_accuracy_calibrated": 0.59,
+    "per_class": {
+      "Atelectasis": {
+        "roc_auc": 0.7433615678458727,
+        "average_precision": 0.29466826445135613,
+        "threshold": -0.03319987282156944,
+        "positives": 270
+      },
+      "Cardiomegaly": {
+        "roc_auc": 0.8676395831568245,
+        "average_precision": 0.26609937582220905,
+        "threshold": -0.03757166862487793,
+        "positives": 58
+      },
+      "Consolidation": {
+        "roc_auc": 0.7517544903056975,
+        "average_precision": 0.10018489605885106,
+        "threshold": -0.04141063243150711,
+        "positives": 98
+      },
+      "Edema": {
+        "roc_auc": 0.823112085372485,
+        "average_precision": 0.10015697207661699,
+        "threshold": -0.041448310017585754,
+        "positives": 48
+      },
+      "Pleural Effusion": {
+        "roc_auc": 0.8548537008239941,
+        "average_precision": 0.5049092931191269,
+        "threshold": -0.032498858869075775,
+        "positives": 306
+      }
+    }
+  }
+}

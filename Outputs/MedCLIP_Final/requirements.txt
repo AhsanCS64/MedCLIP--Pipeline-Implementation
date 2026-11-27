@@ -1,0 +1,4 @@
+# Install PyTorch and torchvision for your device first. See the report.
+transformers==5.20.2
+numpy==2.1.3
+Pillow==13.0.0

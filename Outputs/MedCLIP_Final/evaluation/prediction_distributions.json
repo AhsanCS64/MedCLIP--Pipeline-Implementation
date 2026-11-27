@@ -1,0 +1,38 @@
+{
+  "test_count": 2500,
+  "ground_truth_cardinality_0_to_5": [
+    1887,
+    467,
+    126,
+    19,
+    1,
+    0
+  ],
+  "models": {
+    "pretrained": {
+      "predicted_cardinality_0_to_5": [
+        4,
+        16,
+        803,
+        1187,
+        458,
+        32
+      ],
+      "mean_predicted_findings": 2.87,
+      "exact_match_accuracy": 0.0248
+    },
+    "projection_finetuned": {
+      "predicted_cardinality_0_to_5": [
+        1498,
+        560,
+        339,
+        97,
+        6,
+        0
+      ],
+      "mean_predicted_findings": 0.6212,
+      "exact_match_accuracy": 0.59
+    }
+  },
+  "always_all_five_negative_exact_match_accuracy": 0.7548
+}

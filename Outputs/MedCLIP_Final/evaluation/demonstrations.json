@@ -1,0 +1,219 @@
+{
+  "image_to_text": {
+    "query_image_row": 0,
+    "ranking": [
+      {
+        "rank": 1,
+        "index": 4,
+        "description": "FINDINGS: There is a stable closure device projected over the heart. The heart and mediastinum are otherwise normal. There is stable XXXX scarring of left mid lung. The lungs are otherwise clear. There is no infiltrate, effusion, mass or pneumothorax.. IMPRESSION: Stable appearance of the chest",
+        "cosine": -0.040729861706495285,
+        "report_row": 32,
+        "paired_row": false
+      },
+      {
+        "rank": 2,
+        "index": 5,
+        "description": "FINDINGS: . IMPRESSION: Winged right scapula consistent with supporting structure soft tissue injury. No visible fractures. No visible cardiopulmonary injury.",
+        "cosine": -0.04118173569440842,
+        "report_row": 49,
+        "paired_row": false
+      },
+      {
+        "rank": 3,
+        "index": 2,
+        "description": "FINDINGS: The cardiomediastinal silhouette is normal. Lungs are hyperexpanded but clear without evidence of effusion or infiltrate. There is a small right lower lobe calcified granuloma that is unchanged from prior examinations. No acute bony abnormality. No pneumothorax or pneumomediastinum.. IMPRESSION: 1. Hyperexpanded lungs.",
+        "cosine": -0.05044649541378021,
+        "report_row": 15,
+        "paired_row": false
+      },
+      {
+        "rank": 4,
+        "index": 3,
+        "description": "FINDINGS: The cardiac contours are normal. The lungs are clear. Thoracic spondylosis.. IMPRESSION: No acute process.",
+        "cosine": -0.05870819464325905,
+        "report_row": 23,
+        "paired_row": false
+      },
+      {
+        "rank": 5,
+        "index": 0,
+        "description": "FINDINGS: . IMPRESSION: Heart size is normal and lungs are clear. No infiltrates or atelectasis. Gallbladder XXXX clips.",
+        "cosine": -0.06540735065937042,
+        "report_row": 0,
+        "paired_row": true
+      },
+      {
+        "rank": 6,
+        "index": 1,
+        "description": "FINDINGS: The heart size and cardiopulmonary silhouette is normal. There is no focal airspace opacity, pleural effusion, or pneumothorax. The obstruction are intact with mild degenerative change in the thoracic spine.. IMPRESSION: No acute cardiopulmonary finding.",
+        "cosine": -0.06668274104595184,
+        "report_row": 8,
+        "paired_row": false
+      }
+    ],
+    "scope": "Six real IU report candidates. The paired row is flagged without assessing clinical correctness."
+  },
+  "text_to_image": {
+    "query_report_row": 0,
+    "query_report": "FINDINGS: . IMPRESSION: Heart size is normal and lungs are clear. No infiltrates or atelectasis. Gallbladder XXXX clips.",
+    "candidate_count": 96,
+    "top_10": [
+      {
+        "rank": 1,
+        "index": 11,
+        "cosine": 0.009591568261384964,
+        "image_row": 11,
+        "paired_row": false
+      },
+      {
+        "rank": 2,
+        "index": 38,
+        "cosine": -0.0014566536992788315,
+        "image_row": 38,
+        "paired_row": false
+      },
+      {
+        "rank": 3,
+        "index": 33,
+        "cosine": -0.010836866684257984,
+        "image_row": 33,
+        "paired_row": false
+      },
+      {
+        "rank": 4,
+        "index": 71,
+        "cosine": -0.014645583927631378,
+        "image_row": 73,
+        "paired_row": false
+      },
+      {
+        "rank": 5,
+        "index": 85,
+        "cosine": -0.016511239111423492,
+        "image_row": 87,
+        "paired_row": false
+      },
+      {
+        "rank": 6,
+        "index": 47,
+        "cosine": -0.019674289971590042,
+        "image_row": 47,
+        "paired_row": false
+      },
+      {
+        "rank": 7,
+        "index": 92,
+        "cosine": -0.021541833877563477,
+        "image_row": 94,
+        "paired_row": false
+      },
+      {
+        "rank": 8,
+        "index": 80,
+        "cosine": -0.022185834124684334,
+        "image_row": 82,
+        "paired_row": false
+      },
+      {
+        "rank": 9,
+        "index": 3,
+        "cosine": -0.023410646244883537,
+        "image_row": 3,
+        "paired_row": false
+      },
+      {
+        "rank": 10,
+        "index": 73,
+        "cosine": -0.024162588641047478,
+        "image_row": 75,
+        "paired_row": false
+      }
+    ]
+  },
+  "zero_shot": {
+    "source": "ChestMNIST official test array",
+    "test_array_index": 215,
+    "ranking": [
+      {
+        "rank": 1,
+        "class": "Consolidation",
+        "cosine": -0.04585474357008934,
+        "dataset_label": 0,
+        "notebook_cosine": -0.0457761213183403
+      },
+      {
+        "rank": 2,
+        "class": "Edema",
+        "cosine": -0.05388219282031059,
+        "dataset_label": 0,
+        "notebook_cosine": -0.05379618704319
+      },
+      {
+        "rank": 3,
+        "class": "Pleural Effusion",
+        "cosine": -0.06024156138300896,
+        "dataset_label": 0,
+        "notebook_cosine": -0.060117729008197784
+      },
+      {
+        "rank": 4,
+        "class": "Atelectasis",
+        "cosine": -0.07973505556583405,
+        "dataset_label": 1,
+        "notebook_cosine": -0.07963541150093079
+      },
+      {
+        "rank": 5,
+        "class": "Cardiomegaly",
+        "cosine": -0.12345264852046967,
+        "dataset_label": 1,
+        "notebook_cosine": -0.12331713736057281
+      }
+    ],
+    "checkpoint": "original pretrained"
+  },
+  "author_example": {
+    "pretrained": [
+      {
+        "rank": 1,
+        "index": 0,
+        "description": "lungs remain severely hyperinflated with upper lobe emphysema",
+        "cosine": -0.0338338278234005
+      },
+      {
+        "rank": 2,
+        "index": 1,
+        "description": "opacity left costophrenic angle is new since prior exam",
+        "cosine": -0.06663182377815247
+      }
+    ],
+    "fine_tuned": [
+      {
+        "rank": 1,
+        "index": 0,
+        "description": "lungs remain severely hyperinflated with upper lobe emphysema",
+        "cosine": -0.011931990273296833
+      },
+      {
+        "rank": 2,
+        "index": 1,
+        "description": "opacity left costophrenic angle is new since prior exam",
+        "cosine": -0.05346240475773811
+      }
+    ]
+  },
+  "verification": {
+    "notebook_scores_match": true,
+    "rank_orders_match": true,
+    "author_example_max_abs_error": {
+      "author_pretrained": 0.0,
+      "author_fine_tuned": 0.0
+    },
+    "iu_image_to_text_max_abs_error": 3.725290298461914e-08,
+    "iu_text_to_image_max_abs_error": 7.450580596923828e-09,
+    "zero_shot_max_abs_error": 0.00013551115989685059,
+    "zero_shot_comparison": "Standalone direct full-precision inference compared with the original FP16 backbone cache and FP32 projections.",
+    "checkpoint_reload": "Fresh subprocess loaded base weights, then applied the exported epoch-3 delta and reproduced the original adapted demo scores.",
+    "independent_subprocess_device": "cuda:0"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "annotation_provenance": "Open-i metadata mirror, MeSH field (manual study-level report tags)",
+  "annotation_url": "https://huggingface.co/datasets/ykumards/open-i/tree/790f3151f867653cd90371e28cbca2f131dea8f2",
+  "annotation_metadata_sha256": "2d4eaa2d122265c4a8d4ef169a62c9ba47d447dfe42da77567a4c10bd34b04c4",
+  "original_candidate_pool_size": 96,
+  "exact_join_coverage": {
+    "unique_exact_section_match": 84,
+    "ambiguous": 12
+  },
+  "join_rule": "Unique exact match of token-normalized Findings and Impression; case and punctuation removed. No fuzzy matching.",
+  "tag_to_finding": {
+    "pulmonary atelectasis": "Atelectasis",
+    "atelectasis": "Atelectasis",
+    "cardiomegaly": "Cardiomegaly",
+    "pulmonary consolidation": "Consolidation",
+    "consolidation": "Consolidation",
+    "pulmonary edema": "Edema",
+    "pleural effusion": "Pleural Effusion"
+  },
+  "linked_finding_counts": {
+    "Atelectasis": 5,
+    "Cardiomegaly": 11,
+    "Pleural Effusion": 6,
+    "Edema": 2
+  },
+  "relevance": "Share at least one of five manually tagged report findings; exclude the query study itself, including any other views of that study.",
+  "label_scope": "Manual study-level report annotations used as proxy image labels; no independently adjudicated image findings. Cases without a selected tag remain candidates but are not scored as queries.",
+  "checkpoint": "Original pretrained MedCLIP ResNet50",
+  "candidate_count_before_study_exclusion": 84,
+  "metrics": {
+    "image_to_report": {
+      "eligible_queries": 18,
+      "mean_average_precision": 0.12117361265235067,
+      "mean_random_precision": 0.10441767068273093,
+      "precision_at_1": 0.2222222222222222,
+      "precision_at_5": 0.05555555555555555,
+      "precision_at_10": 0.03888888888888889,
+      "recall_at_1": 0.041666666666666664,
+      "recall_at_5": 0.05555555555555555,
+      "recall_at_10": 0.06944444444444445,
+      "hit_rate_at_1": 0.2222222222222222,
+      "hit_rate_at_5": 0.2222222222222222,
+      "hit_rate_at_10": 0.2222222222222222
+    },
+    "report_to_image": {
+      "eligible_queries": 18,
+      "mean_average_precision": 0.07551998158204408,
+      "mean_random_precision": 0.10441767068273093,
+      "precision_at_1": 0.0,
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.011111111111111112,
+      "recall_at_1": 0.0,
+      "recall_at_5": 0.0,
+      "recall_at_10": 0.020833333333333332,
+      "hit_rate_at_1": 0.0,
+      "hit_rate_at_5": 0.0,
+      "hit_rate_at_10": 0.1111111111111111
+    }
+  },
+  "status": "evaluated"
+}

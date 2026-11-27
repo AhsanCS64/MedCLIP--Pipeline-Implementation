@@ -1,0 +1,95 @@
+{
+  "checkpoint_sha256": "57e0a26011e72954e803d0c4caef2697ff69710b0354969c55af7ba587dec9b0",
+  "strict_pretrained_load": true,
+  "architecture": {
+    "vision": "ResNet50 [3,4,6,3]",
+    "text": "emilyalsentzer/Bio_ClinicalBERT",
+    "embedding_size": 512
+  },
+  "source_revision": "9c3396f20d5d54e4fae241b8cb06ca45848e98c9",
+  "tested_upstream_loss_sha256": "4a53ff81c5dd62cde29e5b4b5d34c1cd41631348c775f1e8896358b413a05fe6",
+  "independent_sampling": "The training loop shuffles image indices and samples prompts independently by class. The contrastive batch compares 64 images to 40 prompts.",
+  "encoder_freezing": "Frozen in effect through evaluation mode, detached cached features, and exclusion from the optimizer. The notebook does not toggle requires_grad=False on backbone parameters.",
+  "backbone_gradient_probe_count": 358,
+  "backbone_gradients_received": 0,
+  "probe_gradient_norms": {
+    "vision_projection": 0.028256958350539207,
+    "text_projection": 0.13616979122161865,
+    "logit_scale": 0.008486327715218067
+  },
+  "probe_image_to_text_loss": 3.6697423458099365,
+  "probe_text_to_image_loss": 4.137105464935303,
+  "probe_symmetric_loss": 3.903424024581909,
+  "optimizer_steps_during_audit": 0,
+  "semantic_target_example": {
+    "image_labels": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "text_labels": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "released_dot_product": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "paper_cosine_with_zero_norm_guard": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.7071067690849304,
+        0.7071067690849304,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "zero_label_behavior": "Released dot products are zero for all candidate prompts in this case, so the image-to-text target row is uniform. The paper's cosine formula needs a zero-norm convention."
+  }
+}

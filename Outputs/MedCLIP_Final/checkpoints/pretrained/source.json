@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/RyanWangZf/MedCLIP",
+  "source_revision": "9c3396f20d5d54e4fae241b8cb06ca45848e98c9",
+  "pretrained_archive": "https://storage.googleapis.com/pytrial/medclip-pretrained.zip",
+  "pretrained_archive_member_basename": "pytorch_model.bin",
+  "pretrained_checkpoint_sha256": "57e0a26011e72954e803d0c4caef2697ff69710b0354969c55af7ba587dec9b0"
+}

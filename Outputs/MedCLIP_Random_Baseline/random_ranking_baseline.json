@@ -1,0 +1,102 @@
+{
+  "trials": 10000,
+  "rng_seed": 20261127,
+  "standard_deviation": "Sample SD across replicate-level macro averages, ddof=1",
+  "randomization_unit": "Independent uniform ranking per eligible query and direction within each trial.",
+  "directions": {
+    "image_to_report": {
+      "eligible_queries": 18,
+      "metrics": {
+        "mean_average_precision": {
+          "medclip": 0.12117361265235067,
+          "random_mean": 0.1481309731483449,
+          "random_sd": 0.01486958405325841,
+          "random_exact_expected_mean": 0.1481272027038729
+        },
+        "precision_at_1": {
+          "medclip": 0.2222222222222222,
+          "random_mean": 0.10451111111111114,
+          "random_sd": 0.07156652144343727,
+          "random_exact_expected_mean": 0.10441767068273093
+        },
+        "precision_at_5": {
+          "medclip": 0.05555555555555555,
+          "random_mean": 0.10444333333333332,
+          "random_sd": 0.03135061798199807,
+          "random_exact_expected_mean": 0.10441767068273093
+        },
+        "precision_at_10": {
+          "medclip": 0.03888888888888889,
+          "random_mean": 0.10442666666666668,
+          "random_sd": 0.021356748982981826,
+          "random_exact_expected_mean": 0.10441767068273093
+        },
+        "recall_at_1": {
+          "medclip": 0.041666666666666664,
+          "random_mean": 0.012097499999999999,
+          "random_sd": 0.009101984015443359,
+          "random_exact_expected_mean": 0.01204819277108434
+        },
+        "recall_at_5": {
+          "medclip": 0.05555555555555555,
+          "random_mean": 0.06027609126984128,
+          "random_sd": 0.019864808063598,
+          "random_exact_expected_mean": 0.06024096385542169
+        },
+        "recall_at_10": {
+          "medclip": 0.06944444444444445,
+          "random_mean": 0.12053884920634923,
+          "random_sd": 0.02701978578910646,
+          "random_exact_expected_mean": 0.12048192771084339
+        }
+      }
+    },
+    "report_to_image": {
+      "eligible_queries": 18,
+      "metrics": {
+        "mean_average_precision": {
+          "medclip": 0.07551998158204408,
+          "random_mean": 0.1483201082162187,
+          "random_sd": 0.014950751065709426,
+          "random_exact_expected_mean": 0.1481272027038729
+        },
+        "precision_at_1": {
+          "medclip": 0.0,
+          "random_mean": 0.10474444444444446,
+          "random_sd": 0.07115083228924009,
+          "random_exact_expected_mean": 0.10441767068273093
+        },
+        "precision_at_5": {
+          "medclip": 0.0,
+          "random_mean": 0.10452555555555555,
+          "random_sd": 0.031211338098096637,
+          "random_exact_expected_mean": 0.10441767068273093
+        },
+        "precision_at_10": {
+          "medclip": 0.011111111111111112,
+          "random_mean": 0.10466500000000001,
+          "random_sd": 0.02139219788160191,
+          "random_exact_expected_mean": 0.10441767068273093
+        },
+        "recall_at_1": {
+          "medclip": 0.0,
+          "random_mean": 0.012105357142857143,
+          "random_sd": 0.00903013795299901,
+          "random_exact_expected_mean": 0.01204819277108434
+        },
+        "recall_at_5": {
+          "medclip": 0.0,
+          "random_mean": 0.06038753968253968,
+          "random_sd": 0.01987329526581398,
+          "random_exact_expected_mean": 0.06024096385542169
+        },
+        "recall_at_10": {
+          "medclip": 0.020833333333333332,
+          "random_mean": 0.12084581349206351,
+          "random_sd": 0.0272448998404634,
+          "random_exact_expected_mean": 0.12048192771084339
+        }
+      }
+    }
+  }
+}

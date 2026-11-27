@@ -1,0 +1,21 @@
+{
+  "query_report": "FINDINGS: . IMPRESSION: Heart size is normal and lungs are clear. No infiltrates or atelectasis. Gallbladder XXXX clips.",
+  "query_row": 0,
+  "top_images": [
+    {
+      "row": 11,
+      "cosine": 0.009591573849320412,
+      "paired": false
+    },
+    {
+      "row": 38,
+      "cosine": -0.0014566555619239807,
+      "paired": false
+    },
+    {
+      "row": 33,
+      "cosine": -0.01083686575293541,
+      "paired": false
+    }
+  ]
+}

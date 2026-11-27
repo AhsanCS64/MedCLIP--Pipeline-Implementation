@@ -1,0 +1,169 @@
+{
+  "model": "authors' MedCLIP ResNet50 + Bio_ClinicalBERT",
+  "source": "https://github.com/RyanWangZf/MedCLIP",
+  "source_revision": "9c3396f20d5d54e4fae241b8cb06ca45848e98c9",
+  "pretrained_archive": "https://storage.googleapis.com/pytrial/medclip-pretrained.zip",
+  "pretrained_checkpoint_sha256": "57e0a26011e72954e803d0c4caef2697ff69710b0354969c55af7ba587dec9b0",
+  "size": 224,
+  "resampling": "bicubic",
+  "image_mean": 0.5862785803043838,
+  "image_std": 0.27950088968644304,
+  "max_text_tokens": 77,
+  "class_names": [
+    "Atelectasis",
+    "Cardiomegaly",
+    "Consolidation",
+    "Edema",
+    "Pleural Effusion"
+  ],
+  "chestmnist_label_indices": {
+    "Atelectasis": 0,
+    "Cardiomegaly": 1,
+    "Consolidation": 8,
+    "Edema": 9,
+    "Pleural Effusion": 2
+  },
+  "prompt_bank": {
+    "Atelectasis": [
+      "minimal subsegmental atelectasis at the right lower lobe",
+      "minimal bibasilar atelectasis at the bilateral lung bases",
+      "minimal bibasilar atelectasis at the lung bases",
+      "minimal trace atelectasis at the left lung zone",
+      "mild bandlike atelectasis at the lung bases",
+      " retrocardiac atelectasis at the right lung zone",
+      "mild subsegmental atelectasis at the left lung zone",
+      "mild linear atelectasis at the left lower lobe",
+      "mild trace atelectasis at the upper lung zone",
+      "minimal residual atelectasis at the left lung zone",
+      " residual atelectasis at the bilateral lung bases",
+      " subsegmental atelectasis at the right lower lobe"
+    ],
+    "Cardiomegaly": [
+      " cardiomegaly which is unchanged ",
+      " portable view of the chest demonstrates mild cardiomegaly ",
+      " mildly prominent cardiac silhouette ",
+      " redemonstration of cardiomegaly ",
+      " heart size is at the upper limits of normal ",
+      " portable view of the chest demonstrates stable cardiomegaly ",
+      " ap erect chest radiograph demonstrates the heart size is the upper limits of normal ",
+      " cardiac silhouette size is upper limits of normal ",
+      " cardiac silhouette size is mildly enlarged ",
+      " persistent cardiomegaly with prominent upper lobe vessels ",
+      " cardiomegaly unchanged ",
+      " mildly enlarged cardiac silhouette, likely left ventricular enlargement. other chambers are less prominent "
+    ],
+    "Consolidation": [
+      "improved airspace consolidation at the right uppper lobe",
+      "increased airspace consolidation at the left upper lobe",
+      " retrocardiac consolidation at the right lung base",
+      " retrocardiac consolidation at the lower lung zone",
+      "improved patchy consolidation at the right lower lobe",
+      "apperance of retrocardiac consolidation at the left upper lobe",
+      " patchy consolidation at the right lung base",
+      "increased retrocardiac consolidation at the left upper lobe",
+      " airspace consolidation at the left lower lobe",
+      "apperance of airspace consolidation at the right lung base",
+      " bilateral consolidation at the upper lung zone",
+      "improved retrocardiac consolidation at the lower lung zone"
+    ],
+    "Edema": [
+      "moderate pulmonary edema ",
+      "improvement in trace interstitial edema ",
+      "presistent trace interstitial edema ",
+      "moderate pulmonary interstitial edema ",
+      "improvement in pulmonary edema ",
+      " trace interstitial edema ",
+      "mild trace interstitial edema ",
+      "decreased pulmonary edema ",
+      "presistent pulmonary interstitial edema ",
+      "mild pulmonary interstitial edema ",
+      " pulmonary edema ",
+      "decreased trace interstitial edema "
+    ],
+    "Pleural Effusion": [
+      "increased left bilateral pleural effusion",
+      "small tiny bilateral pleural effusion",
+      "large right bilateral pleural effusion",
+      "small left bilateral pleural effusion",
+      "stable left bilateral pleural effusion",
+      "increased tiny bilateral pleural effusion",
+      " tiny subpulmonic pleural effusion",
+      "stable right bilateral pleural effusion",
+      " right bilateral pleural effusion",
+      "increased right bilateral pleural effusion",
+      "stable left subpulmonic pleural effusion",
+      "decreased tiny subpulmonic pleural effusion"
+    ]
+  },
+  "chestmnist": {
+    "source": "https://zenodo.org/records/10519652/files/chestmnist_64.npz",
+    "file_md5": "9de6cd0b934ebb5b7426cfba5efbae16",
+    "splits": {
+      "train": {
+        "official_size": 78468,
+        "evaluated_size": 2048,
+        "positives": {
+          "Atelectasis": 496,
+          "Cardiomegaly": 123,
+          "Consolidation": 235,
+          "Edema": 127,
+          "Pleural Effusion": 609
+        }
+      },
+      "val": {
+        "official_size": 11219,
+        "evaluated_size": 1024,
+        "positives": {
+          "Atelectasis": 101,
+          "Cardiomegaly": 27,
+          "Consolidation": 54,
+          "Edema": 20,
+          "Pleural Effusion": 121
+        }
+      },
+      "test": {
+        "official_size": 22433,
+        "evaluated_size": 2500,
+        "positives": {
+          "Atelectasis": 270,
+          "Cardiomegaly": 58,
+          "Consolidation": 98,
+          "Edema": 48,
+          "Pleural Effusion": 306
+        }
+      }
+    },
+    "seed": 142
+  },
+  "training": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "batch_size": 64,
+    "epochs": 4,
+    "selected_epoch": 3,
+    "duration_seconds": 0.8847755550000329,
+    "peak_cuda_allocated_mib": 604.04248046875,
+    "feature_extraction_seconds": 13.787030117000086,
+    "feature_extraction_precision": "fp16 autocast",
+    "trainable_components": [
+      "image projection",
+      "text projection",
+      "logit scale"
+    ]
+  },
+  "environment": {
+    "python": "3.13.16",
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "packages": {
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "transformers": "5.20.2",
+      "numpy": "2.1.3",
+      "Pillow": "13.0.0",
+      "requests": "2.34.2",
+      "matplotlib": "3.10.0",
+      "scikit-learn": "1.6.1"
+    }
+  }
+}

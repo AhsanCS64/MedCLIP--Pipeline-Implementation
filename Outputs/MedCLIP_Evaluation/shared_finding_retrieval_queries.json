@@ -1,0 +1,1625 @@
+{
+  "linked_studies": [
+    {
+      "matrix_index": 0,
+      "mirror_row": 0,
+      "study_uid": "2830",
+      "manual_tags": [
+        "Surgical Instruments/abdomen"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 1,
+      "mirror_row": 1,
+      "study_uid": "545",
+      "manual_tags": [
+        "Opacity/lung/base/bilateral",
+        "Hernia, Hiatal",
+        "Lung/hypoinflation",
+        "Pulmonary Atelectasis/base/bilateral/focal"
+      ],
+      "findings": [
+        "Atelectasis"
+      ]
+    },
+    {
+      "matrix_index": 2,
+      "mirror_row": 2,
+      "study_uid": "3248",
+      "manual_tags": [
+        "Cardiomegaly/borderline",
+        "Atherosclerosis/aorta",
+        "Pleural Effusion/bilateral/small",
+        "Airspace Disease/lung/base/bilateral",
+        "Catheters, Indwelling/right",
+        "Abdomen/enlarged/mild"
+      ],
+      "findings": [
+        "Cardiomegaly",
+        "Pleural Effusion"
+      ]
+    },
+    {
+      "matrix_index": 3,
+      "mirror_row": 3,
+      "study_uid": "2758",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 4,
+      "mirror_row": 4,
+      "study_uid": "3772",
+      "manual_tags": [
+        "Calcified Granuloma",
+        "Spine/degenerative"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 5,
+      "mirror_row": 5,
+      "study_uid": "3283",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 6,
+      "mirror_row": 6,
+      "study_uid": "1022",
+      "manual_tags": [
+        "Nodule/lung/upper lobe/right/small",
+        "Calcinosis/lung/upper lobe/right/small"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 7,
+      "mirror_row": 7,
+      "study_uid": "2661",
+      "manual_tags": [
+        "Cardiomegaly/mild",
+        "Lung/hypoinflation"
+      ],
+      "findings": [
+        "Cardiomegaly"
+      ]
+    },
+    {
+      "matrix_index": 8,
+      "mirror_row": 8,
+      "study_uid": "1913",
+      "manual_tags": [
+        "Thoracic Vertebrae/degenerative/mild"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 9,
+      "mirror_row": 9,
+      "study_uid": "1959",
+      "manual_tags": [
+        "Granulomatous Disease"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 10,
+      "mirror_row": 10,
+      "study_uid": "2427",
+      "manual_tags": [
+        "Hernia, Hiatal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 11,
+      "mirror_row": 11,
+      "study_uid": "1341",
+      "manual_tags": [
+        "Catheters, Indwelling/right"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 12,
+      "mirror_row": 12,
+      "study_uid": "2368",
+      "manual_tags": [
+        "Thoracic Vertebrae/degenerative/mild"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 13,
+      "mirror_row": 13,
+      "study_uid": "3971",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 14,
+      "mirror_row": 14,
+      "study_uid": "1882",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 15,
+      "mirror_row": 15,
+      "study_uid": "197",
+      "manual_tags": [
+        "Lung/hyperdistention",
+        "Calcified Granuloma/lung/lower lobe/right/small"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 17,
+      "mirror_row": 17,
+      "study_uid": "3712",
+      "manual_tags": [
+        "Bone Diseases, Metabolic"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 18,
+      "mirror_row": 18,
+      "study_uid": "3833",
+      "manual_tags": [
+        "Costophrenic Angle/right/blunted",
+        "Thickening/pleura/right",
+        "Sclerosis/pleura/right",
+        "Calcified Granuloma/lung/bilateral/multiple",
+        "Calcinosis/lung/lymph nodes/bilateral/multiple",
+        "Pulmonary Disease, Chronic Obstructive",
+        "Pulmonary Emphysema",
+        "Opacity/lung/apex/left"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 19,
+      "mirror_row": 19,
+      "study_uid": "2288",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 20,
+      "mirror_row": 20,
+      "study_uid": "3394",
+      "manual_tags": [
+        "Cicatrix/lung/base/left",
+        "Spondylosis/thoracic vertebrae"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 21,
+      "mirror_row": 21,
+      "study_uid": "1795",
+      "manual_tags": [
+        "Cardiomegaly/moderate",
+        "Thoracic Vertebrae/degenerative/mild"
+      ],
+      "findings": [
+        "Cardiomegaly"
+      ]
+    },
+    {
+      "matrix_index": 24,
+      "mirror_row": 24,
+      "study_uid": "920",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 25,
+      "mirror_row": 25,
+      "study_uid": "2325",
+      "manual_tags": [
+        "Opacity/lung/base/left"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 26,
+      "mirror_row": 26,
+      "study_uid": "3623",
+      "manual_tags": [
+        "Calcinosis/lymph nodes"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 28,
+      "mirror_row": 28,
+      "study_uid": "530",
+      "manual_tags": [
+        "Cardiomegaly/mild"
+      ],
+      "findings": [
+        "Cardiomegaly"
+      ]
+    },
+    {
+      "matrix_index": 29,
+      "mirror_row": 29,
+      "study_uid": "1842",
+      "manual_tags": [
+        "Nodule/lung/middle lobe/right",
+        "Calcinosis/lung/middle lobe/right"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 30,
+      "mirror_row": 30,
+      "study_uid": "3899",
+      "manual_tags": [
+        "Lung/hyperdistention/mild",
+        "Lung/base/right/obscured"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 31,
+      "mirror_row": 31,
+      "study_uid": "1895",
+      "manual_tags": [
+        "Technical Quality of Image Unsatisfactory"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 32,
+      "mirror_row": 32,
+      "study_uid": "3940",
+      "manual_tags": [
+        "Implanted Medical Device/heart",
+        "Cicatrix/lung/lingula"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 33,
+      "mirror_row": 33,
+      "study_uid": "2118",
+      "manual_tags": [
+        "Implanted Medical Device/left",
+        "Opacity/lung/upper lobe/left",
+        "Pulmonary Atelectasis/upper lobe/left",
+        "Cicatrix/lung/upper lobe/left"
+      ],
+      "findings": [
+        "Atelectasis"
+      ]
+    },
+    {
+      "matrix_index": 34,
+      "mirror_row": 34,
+      "study_uid": "3079",
+      "manual_tags": [
+        "Thoracic Vertebrae/degenerative/multiple",
+        "Arthritis/shoulder/bilateral/mild"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 35,
+      "mirror_row": 35,
+      "study_uid": "2345",
+      "manual_tags": [
+        "Thoracic Vertebrae/degenerative/chronic/mild"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 36,
+      "mirror_row": 36,
+      "study_uid": "1950",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 37,
+      "mirror_row": 37,
+      "study_uid": "2168",
+      "manual_tags": [
+        "Scoliosis/thoracic vertebrae/right"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 38,
+      "mirror_row": 38,
+      "study_uid": "3921",
+      "manual_tags": [
+        "Catheters, Indwelling/left"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 39,
+      "mirror_row": 39,
+      "study_uid": "2410",
+      "manual_tags": [
+        "Calcinosis/lung/hilum/lymph nodes/left",
+        "Calcinosis/lung/lower lobe/left",
+        "Nodule/lung/lower lobe/left",
+        "Granuloma/lung/lower lobe/left",
+        "Lung/hyperdistention/severe"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 40,
+      "mirror_row": 40,
+      "study_uid": "2094",
+      "manual_tags": [
+        "Epicardial Fat/prominent",
+        "Granuloma/thoracic vertebrae"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 41,
+      "mirror_row": 41,
+      "study_uid": "1642",
+      "manual_tags": [
+        "Thoracic Vertebrae/degenerative"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 42,
+      "mirror_row": 42,
+      "study_uid": "67",
+      "manual_tags": [
+        "Lung/hypoinflation",
+        "Markings/bronchovascular"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 43,
+      "mirror_row": 43,
+      "study_uid": "3123",
+      "manual_tags": [
+        "Cardiomegaly/mild",
+        "Thickening/pleura/right",
+        "Pleural Effusion/right",
+        "Granulomatous Disease/mild"
+      ],
+      "findings": [
+        "Cardiomegaly",
+        "Pleural Effusion"
+      ]
+    },
+    {
+      "matrix_index": 44,
+      "mirror_row": 44,
+      "study_uid": "1096",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 46,
+      "mirror_row": 46,
+      "study_uid": "391",
+      "manual_tags": [
+        "Lung/hypoinflation"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 47,
+      "mirror_row": 47,
+      "study_uid": "1767",
+      "manual_tags": [
+        "Calcified Granuloma/lung/lower lobe/right"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 48,
+      "mirror_row": 48,
+      "study_uid": "2482",
+      "manual_tags": [
+        "Pneumothorax/apex/right",
+        "Pulmonary Atelectasis/base/left/mild"
+      ],
+      "findings": [
+        "Atelectasis"
+      ]
+    },
+    {
+      "matrix_index": 49,
+      "mirror_row": 49,
+      "study_uid": "3443",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 50,
+      "mirror_row": 50,
+      "study_uid": "1518",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 51,
+      "mirror_row": 52,
+      "study_uid": "1189",
+      "manual_tags": [
+        "Granulomatous Disease",
+        "Thoracic Vertebrae/degenerative/mild"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 52,
+      "mirror_row": 53,
+      "study_uid": "2518",
+      "manual_tags": [
+        "Osteophyte/thoracic vertebrae/multiple"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 53,
+      "mirror_row": 54,
+      "study_uid": "188",
+      "manual_tags": [
+        "Pleural Effusion/left/moderate",
+        "Pulmonary Atelectasis/base/left",
+        "Airspace Disease/lung/base/left"
+      ],
+      "findings": [
+        "Atelectasis",
+        "Pleural Effusion"
+      ]
+    },
+    {
+      "matrix_index": 54,
+      "mirror_row": 55,
+      "study_uid": "1733",
+      "manual_tags": [
+        "Lung/obscured",
+        "Opacity/lung/base/left",
+        "Pleural Effusion/left",
+        "Pulmonary Atelectasis/base/left",
+        "Technical Quality of Image Unsatisfactory"
+      ],
+      "findings": [
+        "Atelectasis",
+        "Pleural Effusion"
+      ]
+    },
+    {
+      "matrix_index": 55,
+      "mirror_row": 56,
+      "study_uid": "1318",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 56,
+      "mirror_row": 57,
+      "study_uid": "3880",
+      "manual_tags": [
+        "Cardiomegaly",
+        "Opacity/lung/interstitial/prominent/mild",
+        "Pulmonary Edema/interstitial/mild"
+      ],
+      "findings": [
+        "Cardiomegaly",
+        "Edema"
+      ]
+    },
+    {
+      "matrix_index": 57,
+      "mirror_row": 58,
+      "study_uid": "2794",
+      "manual_tags": [
+        "Lung/hyperdistention",
+        "Pulmonary Disease, Chronic Obstructive"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 58,
+      "mirror_row": 60,
+      "study_uid": "1619",
+      "manual_tags": [
+        "Lung/hypoinflation/mild",
+        "Surgical Instruments",
+        "Fractures, Bone/sternum"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 59,
+      "mirror_row": 61,
+      "study_uid": "1228",
+      "manual_tags": [
+        "Aorta/tortuous",
+        "Aorta, Thoracic/tortuous/mild"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 60,
+      "mirror_row": 62,
+      "study_uid": "1825",
+      "manual_tags": [
+        "Scoliosis/mild"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 61,
+      "mirror_row": 63,
+      "study_uid": "2634",
+      "manual_tags": [
+        "Thoracic Vertebrae/degenerative/moderate"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 62,
+      "mirror_row": 64,
+      "study_uid": "731",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 63,
+      "mirror_row": 65,
+      "study_uid": "1569",
+      "manual_tags": [
+        "Arthritis"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 65,
+      "mirror_row": 67,
+      "study_uid": "3789",
+      "manual_tags": [
+        "Cardiomegaly/mild",
+        "Surgical Instruments/abdomen/right"
+      ],
+      "findings": [
+        "Cardiomegaly"
+      ]
+    },
+    {
+      "matrix_index": 66,
+      "mirror_row": 68,
+      "study_uid": "2006",
+      "manual_tags": [
+        "Cardiomegaly/mild",
+        "Calcified Granuloma/lung/base/right",
+        "Spine/degenerative/mild",
+        "Markings/lung/interstitial/chronic"
+      ],
+      "findings": [
+        "Cardiomegaly"
+      ]
+    },
+    {
+      "matrix_index": 67,
+      "mirror_row": 69,
+      "study_uid": "1196",
+      "manual_tags": [
+        "Atherosclerosis/aorta",
+        "Airspace Disease/lung/lower lobe/left",
+        "Surgical Instruments/breast/right"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 68,
+      "mirror_row": 70,
+      "study_uid": "1838",
+      "manual_tags": [
+        "Diaphragm/right/elevated"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 69,
+      "mirror_row": 71,
+      "study_uid": "552",
+      "manual_tags": [
+        "Osteophyte/thoracic vertebrae/multiple",
+        "Calcified Granuloma/lung/apex/right"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 70,
+      "mirror_row": 72,
+      "study_uid": "1957",
+      "manual_tags": [
+        "Pleural Effusion/left/small",
+        "Pleural Effusion/right/moderate",
+        "Opacity/lung/base/bilateral",
+        "Technical Quality of Image Unsatisfactory"
+      ],
+      "findings": [
+        "Pleural Effusion"
+      ]
+    },
+    {
+      "matrix_index": 71,
+      "mirror_row": 73,
+      "study_uid": "146",
+      "manual_tags": [
+        "Technical Quality of Image Unsatisfactory",
+        "Lung/hypoinflation",
+        "Expansile Bone Lesions/ribs/right"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 72,
+      "mirror_row": 74,
+      "study_uid": "2087",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 76,
+      "mirror_row": 78,
+      "study_uid": "1665",
+      "manual_tags": [
+        "Calcified Granuloma/lung/upper lobe/left"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 77,
+      "mirror_row": 79,
+      "study_uid": "1416",
+      "manual_tags": [
+        "Lung/hilum/bilateral/prominent/mild",
+        "Opacity/left",
+        "Cicatrix/left",
+        "Thoracic Vertebrae/degenerative/mild"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 78,
+      "mirror_row": 80,
+      "study_uid": "3299",
+      "manual_tags": [
+        "Lung/hypoinflation",
+        "Markings/bronchovascular"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 79,
+      "mirror_row": 81,
+      "study_uid": "2241",
+      "manual_tags": [
+        "Opacity/lung/apex/bilateral",
+        "Catheters, Indwelling/right",
+        "Surgical Instruments/right",
+        "Mastectomy/right",
+        "Cicatrix/lung/apex/bilateral"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 81,
+      "mirror_row": 83,
+      "study_uid": "299",
+      "manual_tags": [
+        "Hernia, Hiatal/small"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 82,
+      "mirror_row": 84,
+      "study_uid": "2250",
+      "manual_tags": [
+        "Cicatrix/lung/lingula/mild",
+        "Cardiomegaly",
+        "Heart Atria/left/enlarged"
+      ],
+      "findings": [
+        "Cardiomegaly"
+      ]
+    },
+    {
+      "matrix_index": 83,
+      "mirror_row": 85,
+      "study_uid": "3344",
+      "manual_tags": [
+        "Opacity/thoracic vertebrae"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 84,
+      "mirror_row": 86,
+      "study_uid": "802",
+      "manual_tags": [
+        "Technical Quality of Image Unsatisfactory",
+        "Lung/hypoinflation/severe",
+        "Cardiomegaly/mild",
+        "Markings/bronchovascular/severe",
+        "Pulmonary Congestion",
+        "Infiltrate/lung/interstitial",
+        "Kyphosis/severe",
+        "Bone Diseases, Metabolic",
+        "Catheters, Indwelling",
+        "Pulmonary Edema/mild"
+      ],
+      "findings": [
+        "Cardiomegaly",
+        "Edema"
+      ]
+    },
+    {
+      "matrix_index": 85,
+      "mirror_row": 87,
+      "study_uid": "1587",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 86,
+      "mirror_row": 88,
+      "study_uid": "2564",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 87,
+      "mirror_row": 89,
+      "study_uid": "2475",
+      "manual_tags": [
+        "Cardiomegaly/mild",
+        "Aorta/tortuous"
+      ],
+      "findings": [
+        "Cardiomegaly"
+      ]
+    },
+    {
+      "matrix_index": 88,
+      "mirror_row": 90,
+      "study_uid": "3732",
+      "manual_tags": [
+        "Calcinosis/lung/hilum/lymph nodes/left"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 89,
+      "mirror_row": 91,
+      "study_uid": "1762",
+      "manual_tags": [
+        "Calcinosis/lymph nodes/right/paratracheal",
+        "Calcified Granuloma/lung/upper lobe/right"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 90,
+      "mirror_row": 92,
+      "study_uid": "153",
+      "manual_tags": [
+        "Catheters, Indwelling",
+        "Pleural Effusion/right/small"
+      ],
+      "findings": [
+        "Pleural Effusion"
+      ]
+    },
+    {
+      "matrix_index": 92,
+      "mirror_row": 94,
+      "study_uid": "65",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 94,
+      "mirror_row": 97,
+      "study_uid": "1074",
+      "manual_tags": [
+        "Lung/hypoinflation"
+      ],
+      "findings": []
+    },
+    {
+      "matrix_index": 95,
+      "mirror_row": 98,
+      "study_uid": "72",
+      "manual_tags": [
+        "normal"
+      ],
+      "findings": []
+    }
+  ],
+  "queries": {
+    "image_to_report": [
+      {
+        "mirror_row": 1,
+        "study_uid": "545",
+        "findings": [
+          "Atelectasis"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 4,
+        "average_precision": 0.4410795825179387,
+        "random_precision": 0.04819277108433735,
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.25,
+        "hit_rate_at_1": 1.0,
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_10": 0.2,
+        "recall_at_10": 0.5,
+        "hit_rate_at_10": 1.0
+      },
+      {
+        "mirror_row": 2,
+        "study_uid": "3248",
+        "findings": [
+          "Cardiomegaly",
+          "Pleural Effusion"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 14,
+        "average_precision": 0.10002095143924104,
+        "random_precision": 0.1686746987951807,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 7,
+        "study_uid": "2661",
+        "findings": [
+          "Cardiomegaly"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.07030659170772265,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 21,
+        "study_uid": "1795",
+        "findings": [
+          "Cardiomegaly"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.07093008756418535,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 28,
+        "study_uid": "530",
+        "findings": [
+          "Cardiomegaly"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.06994392148736743,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 33,
+        "study_uid": "2118",
+        "findings": [
+          "Atelectasis"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 4,
+        "average_precision": 0.041876225095403175,
+        "random_precision": 0.04819277108433735,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 43,
+        "study_uid": "3123",
+        "findings": [
+          "Cardiomegaly",
+          "Pleural Effusion"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 14,
+        "average_precision": 0.09997725621584405,
+        "random_precision": 0.1686746987951807,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 48,
+        "study_uid": "2482",
+        "findings": [
+          "Atelectasis"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 4,
+        "average_precision": 0.2902443290617175,
+        "random_precision": 0.04819277108433735,
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.25,
+        "hit_rate_at_1": 1.0,
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.25,
+        "hit_rate_at_5": 1.0,
+        "precision_at_10": 0.1,
+        "recall_at_10": 0.25,
+        "hit_rate_at_10": 1.0
+      },
+      {
+        "mirror_row": 54,
+        "study_uid": "188",
+        "findings": [
+          "Atelectasis",
+          "Pleural Effusion"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 8,
+        "average_precision": 0.23796680446223828,
+        "random_precision": 0.0963855421686747,
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.125,
+        "hit_rate_at_1": 1.0,
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.125,
+        "hit_rate_at_5": 1.0,
+        "precision_at_10": 0.2,
+        "recall_at_10": 0.25,
+        "hit_rate_at_10": 1.0
+      },
+      {
+        "mirror_row": 55,
+        "study_uid": "1733",
+        "findings": [
+          "Atelectasis",
+          "Pleural Effusion"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 8,
+        "average_precision": 0.24779007756948934,
+        "random_precision": 0.0963855421686747,
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.125,
+        "hit_rate_at_1": 1.0,
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.125,
+        "hit_rate_at_5": 1.0,
+        "precision_at_10": 0.2,
+        "recall_at_10": 0.25,
+        "hit_rate_at_10": 1.0
+      },
+      {
+        "mirror_row": 57,
+        "study_uid": "3880",
+        "findings": [
+          "Cardiomegaly",
+          "Edema"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.07016063070355269,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 67,
+        "study_uid": "3789",
+        "findings": [
+          "Cardiomegaly"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.07023525882783374,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 68,
+        "study_uid": "2006",
+        "findings": [
+          "Cardiomegaly"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.07094966993028554,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 72,
+        "study_uid": "1957",
+        "findings": [
+          "Pleural Effusion"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 5,
+        "average_precision": 0.048651691900388844,
+        "random_precision": 0.060240963855421686,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 84,
+        "study_uid": "2250",
+        "findings": [
+          "Cardiomegaly"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.06962921073041377,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 86,
+        "study_uid": "802",
+        "findings": [
+          "Cardiomegaly",
+          "Edema"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.0700932642800219,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 89,
+        "study_uid": "2475",
+        "findings": [
+          "Cardiomegaly"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.07205813377642542,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 92,
+        "study_uid": "153",
+        "findings": [
+          "Pleural Effusion"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 5,
+        "average_precision": 0.03921134047224277,
+        "random_precision": 0.060240963855421686,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      }
+    ],
+    "report_to_image": [
+      {
+        "mirror_row": 1,
+        "study_uid": "545",
+        "findings": [
+          "Atelectasis"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 4,
+        "average_precision": 0.05963945393502518,
+        "random_precision": 0.04819277108433735,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.1,
+        "recall_at_10": 0.25,
+        "hit_rate_at_10": 1.0
+      },
+      {
+        "mirror_row": 2,
+        "study_uid": "3248",
+        "findings": [
+          "Cardiomegaly",
+          "Pleural Effusion"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 14,
+        "average_precision": 0.11263989665376843,
+        "random_precision": 0.1686746987951807,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 7,
+        "study_uid": "2661",
+        "findings": [
+          "Cardiomegaly"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.09172765259348277,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 21,
+        "study_uid": "1795",
+        "findings": [
+          "Cardiomegaly"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.08730733623164326,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 28,
+        "study_uid": "530",
+        "findings": [
+          "Cardiomegaly"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.08409715128382123,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 33,
+        "study_uid": "2118",
+        "findings": [
+          "Atelectasis"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 4,
+        "average_precision": 0.03172278726835852,
+        "random_precision": 0.04819277108433735,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 43,
+        "study_uid": "3123",
+        "findings": [
+          "Cardiomegaly",
+          "Pleural Effusion"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 14,
+        "average_precision": 0.11214382189656173,
+        "random_precision": 0.1686746987951807,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 48,
+        "study_uid": "2482",
+        "findings": [
+          "Atelectasis"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 4,
+        "average_precision": 0.03908155278769314,
+        "random_precision": 0.04819277108433735,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 54,
+        "study_uid": "188",
+        "findings": [
+          "Atelectasis",
+          "Pleural Effusion"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 8,
+        "average_precision": 0.056862086690340014,
+        "random_precision": 0.0963855421686747,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 55,
+        "study_uid": "1733",
+        "findings": [
+          "Atelectasis",
+          "Pleural Effusion"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 8,
+        "average_precision": 0.07243231970520438,
+        "random_precision": 0.0963855421686747,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.1,
+        "recall_at_10": 0.125,
+        "hit_rate_at_10": 1.0
+      },
+      {
+        "mirror_row": 57,
+        "study_uid": "3880",
+        "findings": [
+          "Cardiomegaly",
+          "Edema"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.08811854684125445,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 67,
+        "study_uid": "3789",
+        "findings": [
+          "Cardiomegaly"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.08761200225092108,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 68,
+        "study_uid": "2006",
+        "findings": [
+          "Cardiomegaly"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.09326033165929308,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 72,
+        "study_uid": "1957",
+        "findings": [
+          "Pleural Effusion"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 5,
+        "average_precision": 0.037150343706568605,
+        "random_precision": 0.060240963855421686,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 84,
+        "study_uid": "2250",
+        "findings": [
+          "Cardiomegaly"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.09048106897805772,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 86,
+        "study_uid": "802",
+        "findings": [
+          "Cardiomegaly",
+          "Edema"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.0918885751521519,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 89,
+        "study_uid": "2475",
+        "findings": [
+          "Cardiomegaly"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 10,
+        "average_precision": 0.08616484278498007,
+        "random_precision": 0.12048192771084337,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      {
+        "mirror_row": 92,
+        "study_uid": "153",
+        "findings": [
+          "Pleural Effusion"
+        ],
+        "candidate_count": 83,
+        "relevant_count": 5,
+        "average_precision": 0.037029898057667675,
+        "random_precision": 0.060240963855421686,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "hit_rate_at_5": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "sample_count": 2500,
+  "official_test_partition_size": 22433,
+  "findings": [
+    "Atelectasis",
+    "Cardiomegaly",
+    "Consolidation",
+    "Edema",
+    "Pleural Effusion"
+  ],
+  "prompts_per_finding": 12,
+  "prompt_source": "Fixed author-written prompt bank from MedCLIP_Final/configs/experiment_config.json",
+  "score": "Mean cosine similarity to the original prompts. No thresholds, class decisions, or calibration.",
+  "interpretation": {
+    "pretrained": "Zero-shot score ranking",
+    "projection_finetuned": "Supervised projection adaptation followed by the same prompt scoring"
+  },
+  "models": {
+    "pretrained": {
+      "macro_roc_auc": 0.3535238097020571,
+      "macro_average_precision": 0.04702336357076593,
+      "per_class": {
+        "Atelectasis": {
+          "roc_auc": 0.40850107955489123,
+          "average_precision": 0.0868000954063433,
+          "positive_count": 270
+        },
+        "Cardiomegaly": {
+          "roc_auc": 0.3411209014657291,
+          "average_precision": 0.016161860871035483,
+          "positive_count": 58
+        },
+        "Consolidation": {
+          "roc_auc": 0.4783258848918418,
+          "average_precision": 0.041459375851908814,
+          "positive_count": 98
+        },
+        "Edema": {
+          "roc_auc": 0.3313281674823273,
+          "average_precision": 0.015422862957367306,
+          "positive_count": 48
+        },
+        "Pleural Effusion": {
+          "roc_auc": 0.20834301511549624,
+          "average_precision": 0.07527262276717475,
+          "positive_count": 306
+        }
+      }
+    },
+    "projection_finetuned": {
+      "macro_roc_auc": 0.8081442855009747,
+      "macro_average_precision": 0.253203760305632,
+      "per_class": {
+        "Atelectasis": {
+          "roc_auc": 0.7433615678458727,
+          "average_precision": 0.29466826445135613,
+          "positive_count": 270
+        },
+        "Cardiomegaly": {
+          "roc_auc": 0.8676395831568245,
+          "average_precision": 0.26609937582220905,
+          "positive_count": 58
+        },
+        "Consolidation": {
+          "roc_auc": 0.7517544903056975,
+          "average_precision": 0.10018489605885106,
+          "positive_count": 98
+        },
+        "Edema": {
+          "roc_auc": 0.823112085372485,
+          "average_precision": 0.10015697207661699,
+          "positive_count": 48
+        },
+        "Pleural Effusion": {
+          "roc_auc": 0.8548537008239941,
+          "average_precision": 0.5049092931191269,
+          "positive_count": 306
+        }
+      }
+    }
+  }
+}

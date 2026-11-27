@@ -1,0 +1,108 @@
+{
+  "source_revision": "9c3396f20d5d54e4fae241b8cb06ca45848e98c9",
+  "base_model_archive": "https://storage.googleapis.com/pytrial/medclip-pretrained.zip",
+  "base_checkpoint_sha256": "57e0a26011e72954e803d0c4caef2697ff69710b0354969c55af7ba587dec9b0",
+  "files": [
+    {
+      "path": "checkpoints/finetuned/projection_delta.pt",
+      "bytes": 5769394,
+      "sha256": "a205282a72571bd30c1c5b0f76327ae3d4fb33a41fef47376382888592c11344"
+    },
+    {
+      "path": "configs/experiment_config.json",
+      "bytes": 6047,
+      "sha256": "92c96dbb058c8ddd42df78f5330106cd8034ac753f53b0076f0218ff0b5b3c11"
+    },
+    {
+      "path": "configs/split_indices.npz",
+      "bytes": 9928,
+      "sha256": "ca84438d6487bb704d841574194397e160988a01f74284e73081eb749383629d"
+    },
+    {
+      "path": "documentation/EXPERIMENT_REPORT.md",
+      "bytes": 7389,
+      "sha256": "a24624c4eb48b5cc7282adbfd1064db5caab22ea85565a5bcb33c3e85e7d7459"
+    },
+    {
+      "path": "inference/medclip_inference.py",
+      "bytes": 3562,
+      "sha256": "4648daad909c7f5bb3aa5a597dc7b3b4c27f262f5b6bb0443c66590b871941d5"
+    },
+    {
+      "path": "inference/requirements.txt",
+      "bytes": 151,
+      "sha256": "e6b294b918ada483246c94078673c157f354d3f9e6e46df838b848ebf6a47cb9"
+    },
+    {
+      "path": "inference/text_config/config.json",
+      "bytes": 638,
+      "sha256": "5b05d9e0305ef2526941166e1b5c272269e494d63b373275055371f8e9d1d5aa"
+    },
+    {
+      "path": "inference/tokenizer/tokenizer.json",
+      "bytes": 668922,
+      "sha256": "782f31ef8f3c622eac3d7313e5e516eb6fdc830d1a08032f8819cf54f6aad1a2"
+    },
+    {
+      "path": "inference/tokenizer/tokenizer_config.json",
+      "bytes": 379,
+      "sha256": "9f0c2c65a70ea18113ffa2e717103e7210ea826e7acc3442b69b346686b55a48"
+    },
+    {
+      "path": "results/metrics.json",
+      "bytes": 2582,
+      "sha256": "7f5708076122b6314d56044ab5a34d543957ae0c31b4d5700d3524f77eb54cb1"
+    },
+    {
+      "path": "results/retrieval.json",
+      "bytes": 1213,
+      "sha256": "5aa69486bc698f7837ce0a76777cde8656d35faf167126b65ed06e14ecdf5a30"
+    },
+    {
+      "path": "results/retrieval_example.json",
+      "bytes": 456,
+      "sha256": "68f8e27b75cb5dcfc8eb14345449718661a65926bdc67bf5c8a8edf5511fce66"
+    },
+    {
+      "path": "results/similarity_example.json",
+      "bytes": 459,
+      "sha256": "5d5f401e0f0af043e8b0db11237d0e922fe9877c1791e81175005dd86cf039d3"
+    },
+    {
+      "path": "results/test_predictions.npz",
+      "bytes": 88269,
+      "sha256": "4e7b7e04b309e96bce76faa98a3a4504996932019e14011a0c4dc0531b6c991a"
+    },
+    {
+      "path": "results/training_history.json",
+      "bytes": 570,
+      "sha256": "cbe86dfb4716d30aea5e3117b458a2635f7c38c9d292fc92210b7921509d2f8a"
+    },
+    {
+      "path": "visualizations/loss_curves.png",
+      "bytes": 55351,
+      "sha256": "506783050d0a90707d1b355d635fa83eafb884c7c07789558a088ed11b43ee6e"
+    },
+    {
+      "path": "visualizations/retrieval_examples.png",
+      "bytes": 314831,
+      "sha256": "f626a6a0f5f9dbac6083ec1b1f02cb019d37897167592a8bea2c25e623f99884"
+    },
+    {
+      "path": "visualizations/similarity_examples.png",
+      "bytes": 181732,
+      "sha256": "babff481baef6349ff2dd22dfbaebb221a0bc9bf96ac2dfaf70eaf12b733918f"
+    },
+    {
+      "path": "visualizations/zero_shot_example.png",
+      "bytes": 59941,
+      "sha256": "96bfd851d8c4a0e18c44c25d680f8082511774200f95cfa9f1d2b539c71ededc"
+    }
+  ],
+  "verified": [
+    "original model strict load",
+    "CUDA image and text forward pass",
+    "projection delta reload",
+    "fresh inference from exported tokenizer and config"
+  ]
+}

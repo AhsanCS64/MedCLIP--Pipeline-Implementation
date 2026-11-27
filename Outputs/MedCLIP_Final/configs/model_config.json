@@ -1,0 +1,26 @@
+{
+  "architecture": "Author-released MedCLIP ResNet50 + Bio_ClinicalBERT",
+  "source": "https://github.com/RyanWangZf/MedCLIP",
+  "source_revision": "9c3396f20d5d54e4fae241b8cb06ca45848e98c9",
+  "pretrained_archive": "https://storage.googleapis.com/pytrial/medclip-pretrained.zip",
+  "pretrained_archive_member_basename": "pytorch_model.bin",
+  "pretrained_checkpoint_sha256": "57e0a26011e72954e803d0c4caef2697ff69710b0354969c55af7ba587dec9b0",
+  "vision_encoder": "ResNet50",
+  "text_encoder": "emilyalsentzer/Bio_ClinicalBERT",
+  "vision_projection": {
+    "input_features": 2048,
+    "output_features": 512,
+    "bias": false
+  },
+  "text_projection": {
+    "input_features": 768,
+    "output_features": 512,
+    "bias": false
+  },
+  "text_pooling": "Mean over hidden-state indices 1, 2 and final; then mean across token positions as implemented upstream.",
+  "pretrained_logit_scale": 2.6149652004241943,
+  "fine_tuned_logit_scale": 2.6123619079589844,
+  "fine_tuned_epoch": 3,
+  "fine_tuned_checkpoint_sha256": "a205282a72571bd30c1c5b0f76327ae3d4fb33a41fef47376382888592c11344",
+  "text_config": "inference/text_config/config.json"
+}

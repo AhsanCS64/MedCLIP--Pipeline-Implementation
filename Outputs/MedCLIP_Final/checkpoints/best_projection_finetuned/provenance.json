@@ -1,0 +1,7 @@
+{
+  "selected_epoch": 3,
+  "selection": "Maximum validation macro ROC-AUC",
+  "checkpoint_sha256": "a205282a72571bd30c1c5b0f76327ae3d4fb33a41fef47376382888592c11344",
+  "validation_macro_roc_auc": 0.8037765454461662,
+  "base_weights_required": true
+}

@@ -1,0 +1,35 @@
+{
+  "base_manifest_sha256": "fdbeed73ce428509f440b029d4824cd281a194d902ad9fbfeefb846c6c89ef27",
+  "files": [
+    {
+      "path": "MEDCLIP_EVALUATION_ADDENDUM.md",
+      "bytes": 3585,
+      "sha256": "91860aea05f9775d6bdd08100e2784fb7eb8b1cdd8ae22af86f568ba57f9ffa9"
+    },
+    {
+      "path": "shared_finding_retrieval.json",
+      "bytes": 2535,
+      "sha256": "b9c1750ffb5ac6c29a5eeef185ff76403865f9e23e22cb6866ff5847b1187a81"
+    },
+    {
+      "path": "shared_finding_retrieval_queries.json",
+      "bytes": 39377,
+      "sha256": "8b46d0e7999213e863a220d06f8e4a7c55186f50a6baef17f6da6523bebb0b91"
+    },
+    {
+      "path": "shared_finding_scores.npz",
+      "bytes": 25601,
+      "sha256": "abf5f899ce285ce3a2b0ba5fdfeab494d7d3077929713557cb50d2395edf1c39"
+    },
+    {
+      "path": "threshold_free_classification.csv",
+      "bytes": 776,
+      "sha256": "a0f8b2aa81be4da155a707d1e10bfe76c33d98dff2d8316ed922ebe598998013"
+    },
+    {
+      "path": "threshold_free_classification.json",
+      "bytes": 2540,
+      "sha256": "65ed1e2a2f7f4828dccad075197dc79c0bc35bfda840ae1e1686ce5eedcfdb3f"
+    }
+  ]
+}

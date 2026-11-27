@@ -1,0 +1,193 @@
+{
+  "format_version": 1,
+  "source_revision": "9c3396f20d5d54e4fae241b8cb06ca45848e98c9",
+  "original_outputs_verified_unchanged": true,
+  "pretrained_weights": "External source documented in checkpoints/pretrained/source.json",
+  "files": [
+    {
+      "path": "checkpoints/best_projection_finetuned/projection_delta.pt",
+      "bytes": 5769394,
+      "sha256": "a205282a72571bd30c1c5b0f76327ae3d4fb33a41fef47376382888592c11344"
+    },
+    {
+      "path": "checkpoints/best_projection_finetuned/provenance.json",
+      "bytes": 251,
+      "sha256": "68793da47315a596bd3fc61b21f2c42cbe9260911404a890f542a9777efaf8ab"
+    },
+    {
+      "path": "checkpoints/pretrained/source.json",
+      "bytes": 373,
+      "sha256": "73b7d097a505fca55d6c97fee062a794b356b553ae1c33d9f18481d3a3c68277"
+    },
+    {
+      "path": "configs/environment.json",
+      "bytes": 308,
+      "sha256": "788c59a80ff0acf60b8ed50286aa3fd6d4afafaf3d3436a7379afb31384a9514"
+    },
+    {
+      "path": "configs/experiment_config.json",
+      "bytes": 6047,
+      "sha256": "92c96dbb058c8ddd42df78f5330106cd8034ac753f53b0076f0218ff0b5b3c11"
+    },
+    {
+      "path": "configs/model_config.json",
+      "bytes": 1139,
+      "sha256": "516ba06fb41acfa408a86d4c09da746aefaad8bfecc2ff124e8c1e1767376445"
+    },
+    {
+      "path": "configs/preprocessing_config.json",
+      "bytes": 793,
+      "sha256": "927430207aca31f815bcdd5f390698be0ba4e55272c106a641ec4e9440200eb8"
+    },
+    {
+      "path": "configs/split_indices.npz",
+      "bytes": 9928,
+      "sha256": "ca84438d6487bb704d841574194397e160988a01f74284e73081eb749383629d"
+    },
+    {
+      "path": "documentation/MEDCLIP_EXPERIMENT_REPORT.md",
+      "bytes": 14845,
+      "sha256": "b23fae8ec4973c24a938cf646a3cf8a87d4721e6bfea951c5fe2d769c26fefb5"
+    },
+    {
+      "path": "evaluation/demonstrations.json",
+      "bytes": 6886,
+      "sha256": "a171d9e18cfef03f729e0a0c9f082c6e4af534a7bc5ca360f72ef632b26a3d26"
+    },
+    {
+      "path": "evaluation/evaluation_report.json",
+      "bytes": 13901,
+      "sha256": "738a4c8fe56f4a845ce91ff09a8e895f0aff64e5eed4bb25469fbaf6e9526a03"
+    },
+    {
+      "path": "evaluation/implementation_audit.json",
+      "bytes": 2286,
+      "sha256": "10e8bde60b042811184efefec5318154c16346875dc8b3fa29e9e5e88193bdba"
+    },
+    {
+      "path": "evaluation/metrics.json",
+      "bytes": 2582,
+      "sha256": "7f5708076122b6314d56044ab5a34d543957ae0c31b4d5700d3524f77eb54cb1"
+    },
+    {
+      "path": "evaluation/per_class_metrics.csv",
+      "bytes": 1694,
+      "sha256": "bd41636267309fc5df264c255fa9636f41ea141482be47af73c16ffa6b612b60"
+    },
+    {
+      "path": "evaluation/prediction_distributions.csv",
+      "bytes": 2290,
+      "sha256": "476683c0f077fab5ee226ffe5aeb9af42237ce24b27415c56ed7e9775e623da0"
+    },
+    {
+      "path": "evaluation/prediction_distributions.json",
+      "bytes": 656,
+      "sha256": "408a966524e0880a96e175494512e4af00ca7d9296d9733010a700ce924d1e55"
+    },
+    {
+      "path": "evaluation/retrieval_metrics.json",
+      "bytes": 1214,
+      "sha256": "0c752325e23f877e9a3f43a70dbcdbed19e10e55a417cdf065c088597ce4ddd3"
+    },
+    {
+      "path": "evaluation/test_predictions.npz",
+      "bytes": 88269,
+      "sha256": "4e7b7e04b309e96bce76faa98a3a4504996932019e14011a0c4dc0531b6c991a"
+    },
+    {
+      "path": "evaluation/training_history.json",
+      "bytes": 570,
+      "sha256": "cbe86dfb4716d30aea5e3117b458a2635f7c38c9d292fc92210b7921509d2f8a"
+    },
+    {
+      "path": "evaluation/validation_predictions.npz",
+      "bytes": 36673,
+      "sha256": "dffda219d04200cd938eea613e87a4b8334225b65bdd920ab3318e9a31e019d2"
+    },
+    {
+      "path": "evaluation/verification.json",
+      "bytes": 675,
+      "sha256": "d950a4afb9533625fe00c9cafe45d2aab7e09e2fc0bcd995290981733a6f4d28"
+    },
+    {
+      "path": "inference/cli_common.py",
+      "bytes": 1550,
+      "sha256": "a1df4093312ac4d01b887da23c1df1976c9c41b12d1dead8d637a41b3767dbaa"
+    },
+    {
+      "path": "inference/image_to_text.py",
+      "bytes": 1762,
+      "sha256": "17195a64a203ba32909bc82c119d561a3322449491578758714b42d30c49cfa2"
+    },
+    {
+      "path": "inference/medclip_inference.py",
+      "bytes": 3562,
+      "sha256": "4648daad909c7f5bb3aa5a597dc7b3b4c27f262f5b6bb0443c66590b871941d5"
+    },
+    {
+      "path": "inference/text_config/config.json",
+      "bytes": 638,
+      "sha256": "5b05d9e0305ef2526941166e1b5c272269e494d63b373275055371f8e9d1d5aa"
+    },
+    {
+      "path": "inference/text_to_image.py",
+      "bytes": 1753,
+      "sha256": "09870a8e9006af128e831a117cfa05f09e4cbc90942536e3f4e6f8a37c5d1f80"
+    },
+    {
+      "path": "inference/tokenizer/tokenizer.json",
+      "bytes": 668922,
+      "sha256": "782f31ef8f3c622eac3d7313e5e516eb6fdc830d1a08032f8819cf54f6aad1a2"
+    },
+    {
+      "path": "inference/tokenizer/tokenizer_config.json",
+      "bytes": 379,
+      "sha256": "9f0c2c65a70ea18113ffa2e717103e7210ea826e7acc3442b69b346686b55a48"
+    },
+    {
+      "path": "inference/zero_shot.py",
+      "bytes": 1813,
+      "sha256": "a815ebdbca68ef69c8249d886b2f9da219e0fc882439bb7afb6a2be94f7a38c7"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 122,
+      "sha256": "bca6ef0152005e63e7ceb5bf4a456f6b5972f5a6605e23fa7be941551d602a85"
+    },
+    {
+      "path": "visualizations/confusion_matrices.png",
+      "bytes": 112518,
+      "sha256": "7014b029cf5f2aabd51e3231878bd3ab5c8eef3dd83a1048c8bd50a1567ab03f"
+    },
+    {
+      "path": "visualizations/image_text_examples.png",
+      "bytes": 434611,
+      "sha256": "f9928614befa69d2a0fe1ea14598a2982562c5159729801294f4606244d636f0"
+    },
+    {
+      "path": "visualizations/precision_recall_curves.png",
+      "bytes": 156246,
+      "sha256": "0094c738d1a35300ec983703918bb269f149c270a0be36deb6f5d893b6e8df3b"
+    },
+    {
+      "path": "visualizations/retrieval_examples.png",
+      "bytes": 486966,
+      "sha256": "8cfef31b95a4aabc2420dcc5267ff405ab362bae90f3f0379b8a68ba14cd4dd8"
+    },
+    {
+      "path": "visualizations/roc_curves.png",
+      "bytes": 146464,
+      "sha256": "96f4352802ab1aded14b925918d039ddbb80ab9164322d1c379b3ae70db1507d"
+    },
+    {
+      "path": "visualizations/training_curves.png",
+      "bytes": 82531,
+      "sha256": "143fffd64f7569352faff9dc1c65caa1ad3d46cefd01d654aa5e8a2e682da722"
+    },
+    {
+      "path": "visualizations/zero_shot_example.png",
+      "bytes": 66225,
+      "sha256": "db173d54a187a21417c51b9e5704578e4efd2efe4050ae34a2fce4841d8298cb"
+    }
+  ]
+}

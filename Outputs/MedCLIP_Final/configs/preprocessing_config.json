@@ -1,0 +1,27 @@
+{
+  "image": {
+    "mode": "L",
+    "padding": "Centered black square with side max(width, height, 224)",
+    "resize": [
+      224,
+      224
+    ],
+    "resampling": "bicubic",
+    "input_scale": "[0, 1]",
+    "mean": [
+      0.5862785803043838
+    ],
+    "std": [
+      0.27950088968644304
+    ],
+    "channels": "One input channel repeated by the upstream ResNet encoder",
+    "chestmnist_thumbnail": "Bicubic resize from 64x64 to 224x224 before the standard pipeline",
+    "classification_audit": "Original backbone feature extraction used FP16 autocast, then FP32 projection and scoring."
+  },
+  "text": {
+    "tokenizer": "inference/tokenizer",
+    "max_tokens": 77,
+    "padding": "Joint longest for class prompts; separately per report for IU retrieval",
+    "truncation": true
+  }
+}
