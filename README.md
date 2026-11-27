@@ -253,39 +253,21 @@ The manifest contains file paths, file sizes and SHA-256 hashes.
 ## Repository Structure
 
 ```text
-MedCLIP/
+MedCLIP--Pipeline-Implementation/
 │
-├── medclip.ipynb
-│
-├── MedCLIP_Final/
-│   ├── checkpoints/
-│   │   ├── pretrained/
-│   │   └── best_projection_finetuned/
-│   │
-│   ├── inference/
-│   │   ├── medclip_inference.py
-│   │   ├── image_to_text.py
-│   │   ├── text_to_image.py
-│   │   └── zero_shot.py
-│   │
-│   ├── evaluation/
-│   │   ├── metrics.json
-│   │   ├── per_class_metrics.csv
-│   │   ├── retrieval_metrics.json
-│   │   └── evaluation_report.json
-│   │
-│   ├── visualizations/
-│   │
-│   ├── configs/
-│   │
-│   ├── documentation/
-│   │   └── MEDCLIP_EXPERIMENT_REPORT.md
-│   │
-│   ├── requirements.txt
-│   └── manifest.json
+└── Outputs/
+    ├── .virtual_documents/
+    ├── MedCLIP_Evaluation/
+    ├── MedCLIP_Final/
+    ├── MedCLIP_Random_Baseline/
+    ├── MedCLIP_Research/
+    ├── README.md
+    └── medclip.ipynb
 │
 └── README.md
 ```
+
+
 
 Additional evaluation outputs, including the shared-finding retrieval analysis and random-ranking baseline, are provided in the uploaded evaluation artifacts.
 
