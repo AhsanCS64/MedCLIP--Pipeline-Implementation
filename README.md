@@ -262,8 +262,8 @@ MedCLIP--Pipeline-Implementation/
     ├── MedCLIP_Random_Baseline/
     ├── MedCLIP_Research/
     ├── README.md
-    └── medclip.ipynb
-│
+    
+└── medclip.ipynb
 └── README.md
 ```
 
